@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 260" width="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="45%" stop-color="#1b1830"/>
+      <stop offset="100%" stop-color="#2a1f45"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="18%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#7AA2F7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7AA2F7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="82%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#FF79C6" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#FF79C6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="snow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FFB7C5" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="cat" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E6DDF7"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 58px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #FFFFFF; letter-spacing: 2px; }
+      .sub { font: 500 19px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #FFB7C5; letter-spacing: 1.5px; }
+      .jp { font: 500 15px 'PingFang SC', 'Yu Gothic', sans-serif; fill: #CBA6F7; letter-spacing: 2px; }
+      .flake { fill: #FFFFFF; }
+      .f1 { animation: fall 9s linear infinite; }
+      .f2 { animation: fall 12s linear infinite; animation-delay: -3s; }
+      .f3 { animation: fall 15s linear infinite; animation-delay: -6s; }
+      @keyframes fall {
+        0% { transform: translateY(-20px); opacity: 0; }
+        15% { opacity: 0.8; }
+        85% { opacity: 0.55; }
+        100% { transform: translateY(280px); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- 雪夜背景 -->
+  <rect width="1280" height="260" fill="url(#bg)"/>
+  <rect width="1280" height="260" fill="url(#glow1)"/>
+  <rect width="1280" height="260" fill="url(#glow2)"/>
+
+  <!-- 飘雪 -->
+  <circle class="flake f1" cx="110" cy="20" r="2.5" opacity="0.8"/>
+  <circle class="flake f2" cx="210" cy="60" r="2" opacity="0.65"/>
+  <circle class="flake f3" cx="330" cy="15" r="3" opacity="0.75"/>
+  <circle class="flake f1" cx="450" cy="90" r="2" opacity="0.6"/>
+  <circle class="flake f2" cx="590" cy="30" r="2.5" opacity="0.7"/>
+  <circle class="flake f3" cx="720" cy="70" r="2" opacity="0.65"/>
+  <circle class="flake f1" cx="860" cy="25" r="2.5" opacity="0.75"/>
+  <circle class="flake f2" cx="1120" cy="40" r="2.5" opacity="0.7"/>
+  <circle class="flake f3" cx="1210" cy="85" r="2" opacity="0.6"/>
+
+  <!-- 左侧雪花装饰 -->
+  <g transform="translate(130, 130)" stroke="#A5D6FF" stroke-width="2" stroke-linecap="round" opacity="0.55">
+    <line x1="0" y1="-16" x2="0" y2="16"/>
+    <line x1="-14" y1="-8" x2="14" y2="8"/>
+    <line x1="-14" y1="8" x2="14" y2="-8"/>
+    <circle cx="0" cy="0" r="3" fill="#A5D6FF" stroke="none"/>
+  </g>
+
+  <!-- 雪地坡面 -->
+  <path d="M0,215 C220,185 390,235 640,210 C890,185 1060,225 1280,200 L1280,260 L0,260 Z" fill="url(#snow)" opacity="0.16"/>
+  <path d="M0,235 C300,210 520,248 780,228 C1010,210 1150,240 1280,225 L1280,260 L0,260 Z" fill="url(#snow)" opacity="0.32"/>
+
+  <!-- 右侧雪猫 -->
+  <g transform="translate(980, 112)">
+    <!-- 尾巴 -->
+    <path d="M55,88 C98,88 110,56 94,34 C86,22 70,25 70,38 C70,48 82,53 88,64 C84,74 70,76 55,76 Z" fill="#FFB7C5" opacity="0.92"/>
+    <!-- 身体 -->
+    <path d="M12,100 C8,62 20,36 46,36 C72,36 84,62 80,100 Z" fill="url(#cat)"/>
+    <!-- 头 -->
+    <circle cx="46" cy="30" r="24" fill="url(#cat)"/>
+    <!-- 耳朵 -->
+    <path d="M24,18 L17,-3 L38,10 Z" fill="url(#cat)"/>
+    <path d="M68,18 L75,-3 L54,10 Z" fill="url(#cat)"/>
+    <path d="M26,14 L22,2 L35,10 Z" fill="#FF79C6" opacity="0.85"/>
+    <path d="M66,14 L70,2 L57,10 Z" fill="#FF79C6" opacity="0.85"/>
+    <!-- 眼睛 -->
+    <path d="M33,28 Q37.5,24.5 42,28" stroke="#3b2d54" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <path d="M50,28 Q54.5,24.5 59,28" stroke="#3b2d54" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <!-- 鼻子 -->
+    <path d="M44.5,34 L47.5,34 L46,36.2 Z" fill="#FF79C6"/>
+    <!-- 腮红 -->
+    <ellipse cx="29" cy="35" rx="4.5" ry="2.4" fill="#FF79C6" opacity="0.55"/>
+    <ellipse cx="63" cy="35" rx="4.5" ry="2.4" fill="#FF79C6" opacity="0.55"/>
+    <!-- 围巾 -->
+    <path d="M22,50 C34,56 58,56 70,50 L72,59 C58,65 34,65 20,59 Z" fill="#FF79C6" opacity="0.9"/>
+  </g>
+
+  <!-- 主标题 -->
+  <text x="640" y="112" text-anchor="middle" class="title">SetsuNeko</text>
+  <text x="640" y="146" text-anchor="middle" class="sub">雪 · 猫  |  Developer · Cat Lover · Terminal Dweller</text>
+  <text x="640" y="176" text-anchor="middle" class="jp">雪のように静かで、猫のように好奇心旺盛</text>
+</svg>
